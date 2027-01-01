@@ -15,7 +15,7 @@ Building multi-tenant AI commerce on the side.
 - **AskBio Hackathon**, Winner, Feb 2026. Issued by Bayer A.G.
 - **Ingenuity Award**, Bayer AI Hackathon, Berlin, Jan 2026. Issued by Bayer A.G.
 - **Built with Claude Life Sciences Hackathon**, Top 500, SeqIntel. Anthropic and Gladstone Institutes.
-- **Meta Global AI Developer Hackathon**, Participant, RECALL, Nov 2026. Solo entry in the Indie track, built with Meta's Muse models.
+- **Meta Muse AI Competition**, Participant, RECALL, Nov 2026. Solo entry in the Indie track of the Meta Global AI Developer Hackathon.
 
 ## Selected work 🛠️
 
