@@ -18,8 +18,8 @@ Building multi-tenant AI commerce on the side.
 
 ## Selected work 🛠️
 
-**[Architecture Decoder](https://coder-rt.github.io/architecture-decoder/)**<br>
-Teams often treat ten architecture terms as competing options, when they really answer three separate questions. This guide untangles them, so each decision gets made on its own terms. Every concept has a plain-language explanation, three depth levels, code examples, and a demo of what breaks without it. Single file, no build step.
+**[Architecture Decoder](https://coder-rt.github.io/architecture-decoder/)** ([read the article](https://coder-rt.github.io/architecture-decoder/))<br>
+Teams often treat ten architecture terms as competing options, when they really answer three separate questions: where code lives, what you deploy, and how code is arranged inside. I wrote this 11,000-word field guide to untangle them, so each decision gets made on its own terms. Every concept has a plain-language explanation, three depth levels, code examples, and a demo of what breaks without it. Single file, no build step.
 
 **[RECALL](https://recall-ten-khaki.vercel.app)** ([recall-ten-khaki.vercel.app](https://recall-ten-khaki.vercel.app))<br>
 A voice-first 3D memory of your home, built first for blind and low-vision people. Scan a room once with an iPhone, ask "where are my keys?", and get walked to them. Built solo in ten days for the Meta Global AI Developer Hackathon.
