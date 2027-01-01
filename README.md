@@ -37,6 +37,8 @@ Sends files directly from one browser to another, with no account and no copy in
 - **Encryption:** AES-256-GCM on every chunk, and SHA-256 to verify every file on arrival. The master key stays in the URL fragment and never reaches a server. HKDF derives separate keys for room access, signaling, and files.
 - **Passcode:** optional SPAKE2 (RFC 9382) with PBKDF2 stretching. It produces a fresh key for the files, hides file names until unlock, and locks the link after five wrong attempts.
 - **Transfer:** WebRTC data channels, with ICE restarts for 75 seconds after a dropped connection. The signaling service keeps rooms in memory only and never handles files.
+- **Deployment and observability:** Next.js on Vercel, and the signaling service in Docker on Fly.io with health checks. Upstash Redis shares rate limits across serverless instances, and Cloudflare Turnstile blocks bots on the contact form. OpenTelemetry traces go to Axiom.
+- **DevOps:** GitHub Actions CI runs type checks, tests, builds, and real Chrome file transfers with Playwright on every pull request. Semgrep, Trivy, Gitleaks, and OSV-Scanner cover security.
 - **Developer tools (preview):** a [TypeScript SDK](https://www.npmjs.com/package/@ghostsend/sdk) for creating and checking links, and an [MCP server](https://www.npmjs.com/package/ghostsend-mcp) that lets AI tools check and hash local files without uploading them.
 
 **SeqIntel**<br>
